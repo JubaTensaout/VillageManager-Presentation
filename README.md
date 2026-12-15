@@ -4,7 +4,7 @@
 
 VillageManager réunit au même endroit les adhérents, les cotisations, les dons, les amendes, les activités et les dépenses. Le trésorier suit en un coup d'œil ce qui est payé, ce qui reste à collecter et l'état des finances, puis édite un bilan PDF prêt pour l'assemblée. Tout fonctionne en local : aucune connexion n'est nécessaire une fois l'application installée.
 
-![Tableau de bord de VillageManager](village_manager.png)
+![VillageManager — suivi des cotisations annuelles](captures/02-cotisations.png)
 
 > **Logiciel propriétaire — Windows 10 / 11**
 >
@@ -51,9 +51,7 @@ Registre complet des adhérents avec recherche rapide par nom, prénom ou famill
 
 ### Cotisations annuelles
 
-Le montant de la cotisation se fixe par année. Pour chaque adhérent, l'application affiche le statut « à jour » ou « impayé », le total perçu et le reste à collecter. L'encaissement se fait en quelques clics, avec édition d'un reçu si besoin.
-
-![Cotisations annuelles](captures/02-cotisations.png)
+Le montant de la cotisation se fixe par année. Pour chaque adhérent, l'application affiche le statut « à jour » ou « impayé », le total perçu et le reste à collecter (voir l'illustration en haut de page). L'encaissement se fait en quelques clics, avec édition d'un reçu si besoin.
 
 ### Dons
 
